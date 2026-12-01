@@ -1,0 +1,6 @@
+{
+  "name": "神經脈衝實驗室 — 4-1 神經系統互動遊戲與評量",
+  "description": "結合音效、電訊號特效與互動闖關的國中自然 4-1 神經系統學習遊戲，內含課後測驗與獎勵點數系統。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
