@@ -66,8 +66,29 @@
   }
 }
 
+@keyframes shake-x {
+  0%, 100% { transform: translateX(0); }
+  20% { transform: translateX(-6px); }
+  40% { transform: translateX(6px); }
+  60% { transform: translateX(-4px); }
+  80% { transform: translateX(4px); }
+}
+
+@keyframes pop-in {
+  0% { transform: scale(0.86); opacity: 0; }
+  65% { transform: scale(1.04); opacity: 1; }
+  100% { transform: scale(1); opacity: 1; }
+}
+
+@keyframes glow-beacon {
+  0%, 100% { opacity: 0.45; transform: scale(1); }
+  50% { opacity: 1; transform: scale(1.22); }
+}
+
 .animate-pulse-ring {
   animation: pulse-ring 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  transform-box: fill-box;
+  transform-origin: center;
 }
 
 .animate-float-up {
@@ -78,10 +99,27 @@
   animation: dash-flow 0.9s linear infinite;
 }
 
+.animate-shake-x {
+  animation: shake-x 0.36s ease-in-out;
+}
+
+.animate-pop-in {
+  animation: pop-in 0.32s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-glow-beacon {
+  animation: glow-beacon 1.6s ease-in-out infinite;
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
 @media (prefers-reduced-motion: reduce) {
   .animate-pulse-ring,
   .animate-float-up,
-  .animate-dash-flow {
+  .animate-dash-flow,
+  .animate-shake-x,
+  .animate-pop-in,
+  .animate-glow-beacon {
     animation: none;
   }
 }
